@@ -1,0 +1,9 @@
+[flake8]
+inline-quotes = "
+max-line-length = 79
+exclude =
+    venv,
+    migrations,
+    __pycache__
+per-file-ignores =
+    cinema_service/settings.py:E501
