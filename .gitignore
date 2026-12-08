@@ -1,0 +1,7 @@
+.idea
+*.sqlite3
+*.sqlite
+*.db
+*.db3
+*.pyc
+__pycache__/
