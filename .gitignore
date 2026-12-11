@@ -7,3 +7,8 @@ db.sqlite3
 .vscode/
 __pycache__/
 *.py[cod]
+db.sqlite3-journal
+*.sqlite
+*.sqlite3
+*.db
+*.db3
