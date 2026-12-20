@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Databases
+*.sqlite3
+*.sqlite
+*.db3
+
+# Collected static files
+staticfiles/
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
