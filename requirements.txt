@@ -1,0 +1,9 @@
+asgiref==3.14.0
+Django==6.1.4
+djangorestframework==3.18.3
+flake8==7.5.0
+mccabe==0.7.0
+pycodestyle==2.15.0
+pyflakes==4.1.0
+sqlparse==0.6.1
+tzdata==2026.6
